@@ -25,8 +25,7 @@ public class EightAutomationTest {
 			System.out.println("Home page is not visible");
 		}
 		driver.findElement(By.xpath("//a[@href='/products']")).click();
-		WebDriverWait waitone=new WebDriverWait(driver, Duration.ofSeconds(10));
-		WebElement element = waitone.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//h2[normalize-space()='All Products']")));
+		WebElement element = wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//h2[normalize-space()='All Products']")));
 
 		// Verify if displayed
 		if (element.isDisplayed()) {
@@ -36,10 +35,9 @@ public class EightAutomationTest {
 		}
 		driver.findElement(By.xpath("//div[@id='accordian']")).isDisplayed();
 		driver.findElement(By.cssSelector("a[href='/product_details/1']")).click();
-		WebDriverWait waittwo = new WebDriverWait(driver, Duration.ofSeconds(10));
 
 		// Locate the product info section
-		WebElement productDetails = waittwo.until(ExpectedConditions.visibilityOfElementLocated(
+		WebElement productDetails = wait.until(ExpectedConditions.visibilityOfElementLocated(
 		By.xpath("//div[@class='product-information']")));
 
 		// Verify individual details (labels) and capture their dynamic values

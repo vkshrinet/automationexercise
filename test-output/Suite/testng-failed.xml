@@ -3,26 +3,13 @@
 <suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Test(failed)">
     <classes>
-      <class name="day25.FourthAutomationTest">
+      <class name="pages.RegisterUser">
         <methods>
-          <include name="TestCase4"/>
+          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="testRegisterUser"/>
         </methods>
-      </class> <!-- day25.FourthAutomationTest -->
-      <class name="day25.FifthAutomationTest">
-        <methods>
-          <include name="TestCase5"/>
-        </methods>
-      </class> <!-- day25.FifthAutomationTest -->
-      <class name="day25.SixthAutomationTest">
-        <methods>
-          <include name="TestCase6"/>
-        </methods>
-      </class> <!-- day25.SixthAutomationTest -->
-      <class name="day25.FirstAutomationTest">
-        <methods>
-          <include name="TestCase1"/>
-        </methods>
-      </class> <!-- day25.FirstAutomationTest -->
+      </class> <!-- pages.RegisterUser -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->

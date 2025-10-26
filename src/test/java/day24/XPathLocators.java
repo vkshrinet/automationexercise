@@ -1,8 +1,12 @@
 package day24;
 
+import java.time.Duration;
+
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
 
 public class XPathLocators {
 
@@ -13,14 +17,30 @@ public class XPathLocators {
 		driver.manage().window().maximize();
 		
 		// Xpath with the single attribute
-		//driver.findElement(By.xpath("//input[@placeholder='Search for Products, Brands and More']")).sendKeys("T-shirt");
+		boolean logo=driver.findElement(By.xpath("//img[@title='Flipkart']")).isDisplayed();
+		System.out.println("Logo Displayed "+logo);
 		
 		// Xpath with the multiple attribute
-		//driver.findElement(By.xpath("//input[@placeholder='Search for Products, Brands and More'][@name='q']")).sendKeys("T-shirt");
+		driver.findElement(By.xpath("//input[@type='text'][@name='q']")).sendKeys("Mobile");
+		driver.findElement(By.xpath("//button[@class='_2iLD__']/*")).click();
+		WebDriverWait wait=new WebDriverWait(driver, Duration.ofSeconds(10));
+		String Mobiles=wait.until(ExpectedConditions.visibilityOfElementLocated(
+				By.xpath("//a[@class='R0cyWM'][normalize-space()='Mobiles']"))).getText();
+		System.out.println("Display text is: "+Mobiles);
+
 		
 		// Xpath with 'and' operator
-		//driver.findElement(By.xpath("//input[@placeholder='Search for Products, Brands and More' and @name='q']")).sendKeys("Phone");
-		
+		boolean display_img=driver.findElement(
+				By.xpath("//img[@alt='MOTOROLA G96 5G (Pantone Ashleigh Blue, 128 GB)' and @class='DByuf4']")
+				).isDisplayed();
+		if (display_img) {
+			System.out.println("Mobile phone displayed");
+		}
+		driver.findElement(
+				By.xpath("//div[normalize-space()='MOTOROLA G96 5G (Pantone Ashleigh Blue, 128 GB)']")
+				).click();
+		wait.until(ExpectedConditions.visibilityOfElementLocated(
+				By.xpath("//button[contains(text(),'Add to cart')]"))).click();
 		// Xpath with 'or' operator
 		//driver.findElement(By.xpath("//input[@placeholder='xyz' or @name='q']")).sendKeys("Phone");
 		
@@ -42,8 +62,9 @@ public class XPathLocators {
 		driver.findElement(By.xpath("//*[contains(@class, 'CGtC98')]")).click();*/
 		
 		// Chained xpath
-		boolean imagestatus=driver.findElement(By.xpath("//div[@class='_16ZfEv']/a/picture/img")).isDisplayed();
-		System.out.println(imagestatus);
+		/*boolean imagestatus=driver.findElement(By.xpath("//div[@class='_16ZfEv']/a/picture/img")).isDisplayed();
+		System.out.println(imagestatus);*/
+		driver.quit();
 	}
 
 }
