@@ -2,35 +2,24 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-10-24T23:37:09 IST" name="Suite" finished-at="2025-10-24T23:39:29 IST" duration-ms="140424">
+  <suite started-at="2026-04-01T23:17:18 IST" name="Default suite" finished-at="2026-04-01T23:17:31 IST" duration-ms="12765">
     <groups>
     </groups>
-    <test started-at="2025-10-24T23:37:09 IST" name="Test" finished-at="2025-10-24T23:39:29 IST" duration-ms="140424">
-      <class name="pages.RegisterUser">
-        <test-method is-config="true" signature="setup()[pri:0, instance:pages.RegisterUser@752325ad]" started-at="2025-10-24T23:37:09 IST" name="setup" finished-at="2025-10-24T23:37:59 IST" duration-ms="50461" status="PASS">
+    <test started-at="2026-04-01T23:17:18 IST" name="Default test" finished-at="2026-04-01T23:17:31 IST" duration-ms="12765">
+      <class name="tests.TestLoginUserWithCorrectEmailPassword">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.TestLoginUserWithCorrectEmailPassword@5aa9e4eb]" started-at="2026-04-01T23:17:18 IST" name="setup" finished-at="2026-04-01T23:17:22 IST" duration-ms="4165" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="testRegisterUser()[pri:0, instance:pages.RegisterUser@752325ad]" started-at="2025-10-24T23:37:59 IST" name="testRegisterUser" finished-at="2025-10-24T23:39:29 IST" duration-ms="89615" status="PASS">
+        <test-method signature="verifyLogin()[pri:0, instance:tests.TestLoginUserWithCorrectEmailPassword@5aa9e4eb]" started-at="2026-04-01T23:17:22 IST" name="verifyLogin" finished-at="2026-04-01T23:17:30 IST" duration-ms="7970" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testRegisterUser -->
-        <test-method is-config="true" signature="captureStatus(org.testng.ITestResult)[pri:0, instance:pages.RegisterUser@752325ad]" started-at="2025-10-24T23:39:29 IST" name="captureStatus" finished-at="2025-10-24T23:39:29 IST" duration-ms="1" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[[TestResult name=testRegisterUser status=SUCCESS method=RegisterUser.testRegisterUser()[pri:0, instance:pages.RegisterUser@752325ad] output={null}]]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- captureStatus -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:pages.RegisterUser@752325ad]" started-at="2025-10-24T23:39:29 IST" name="tearDown" finished-at="2025-10-24T23:39:29 IST" duration-ms="307" status="PASS">
+        </test-method> <!-- verifyLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.TestLoginUserWithCorrectEmailPassword@5aa9e4eb]" started-at="2026-04-01T23:17:30 IST" name="tearDown" finished-at="2026-04-01T23:17:31 IST" duration-ms="580" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-      </class> <!-- pages.RegisterUser -->
-    </test> <!-- Test -->
-  </suite> <!-- Suite -->
+      </class> <!-- tests.TestLoginUserWithCorrectEmailPassword -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
 </testng-results>

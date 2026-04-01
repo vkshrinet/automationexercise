@@ -83,7 +83,7 @@ public class FirstAutomationTest {
             e.printStackTrace();
         }
 	 /*driver.findElement(By.xpath("//li/a[contains(., ' Delete Account')]")).click();
-	 boolean accountDeleted=driver.findElement(By..xpath("//h2/b[text()='Account Deleted!']")).isDisplayed();
+	 boolean accountDeleted=driver.findElement(By.xpath("//h2/b[text()='Account Deleted!']")).isDisplayed();
 	 	if(accountDeleted) {
 	 		System.out.println("Account Deleted is displayed");
 	 	} else {
